@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LiaraCloud — personal cloud lab</title>
+<meta name="description" content="LiaraCloud is a personal cloud lab: self-hosted AI tools, documentation and small services on Linux and Docker.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☁</text></svg>">
+<style>
+:root{--bg:#0b1020;--fg:#e8ecf8;--muted:#95a0bd;--line:#1d2740;--accent:#6ea8fe}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:760px;margin:0 auto;padding:72px 20px 96px}
+h1{font-size:40px;letter-spacing:-.02em;margin:0 0 8px}
+h1 span{color:var(--accent)}
+p.lead{font-size:18px;color:var(--muted);margin:0 0 40px}
+section{border-top:1px solid var(--line);padding:22px 0}
+h2{font-size:15px;text-transform:uppercase;letter-spacing:.14em;color:var(--muted);margin:0 0 12px;font-weight:600}
+ul{margin:0;padding-left:18px}
+li{margin:6px 0}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+code{background:#141b30;border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:14px}
+footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);padding-top:22px;margin-top:34px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card{border:1px solid var(--line);border-radius:12px;padding:16px;background:#0e1528}
+.card b{display:block;margin-bottom:4px}
+.card small{color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+  <h1>Liara<span>Cloud</span></h1>
+  <p class="lead">A personal cloud lab: self-hosted AI tools, documentation and small services running on Linux and Docker.</p>
+
+  <section>
+    <h2>What runs here</h2>
+    <div class="grid">
+      <div class="card"><b>AI workspace</b><small>Self-hosted chat and tooling, reachable on a dedicated subdomain.</small></div>
+      <div class="card"><b>Documentation</b><small>Notes on Linux administration, Docker, networking and self-hosting.</small></div>
+      <div class="card"><b>Demo services</b><small>Small web apps used for experiments and public examples.</small></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Stack</h2>
+    <ul>
+      <li>Debian and Alpine on small VPS instances</li>
+      <li>Docker and Docker Compose for every service</li>
+      <li>Nginx / Caddy reverse proxy, automatic TLS certificates</li>
+      <li>Node.js for the web applications</li>
+      <li>Cloudflare for DNS</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Links</h2>
+    <ul>
+      <li>AI workspace — <a href="https://ai.liaracloud.cn:8443/">ai.liaracloud.cn</a></li>
+      <li>Source and notes — <a href="https://github.com/xinkuangsi-spec">github.com/xinkuangsi-spec</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    LiaraCloud — personal project. Contact: <a href="mailto:xinkuangsi@gmail.com">xinkuangsi@gmail.com</a>
+  </footer>
+</main>
+</body>
+</html>
